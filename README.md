@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🏛️ Omni Zhouli · Chu Lễ Toàn Năng · 合乎周礼
+# Omni Zhouli
 
 > **Master Multilingual Zhouli Prompt & Skill Ecosystem**  
 > Hệ Thống Siêu Kỹ Năng Chu Lễ Toàn Năng · 大周礼时代全能多语言提示词与技能生态
@@ -15,9 +15,9 @@
 
 ---
 
-### 🌐 Language Navigation · Điều Hướng Ngôn Ngữ · 语言导航
+### 🌐 Ngôn Ngữ / Languages / 语言导航
 
-[🇻🇳 Tiếng Việt](#-tiếng-việt) &nbsp;•&nbsp; [🇬🇧 English](#-english) &nbsp;•&nbsp; [🇨🇳 中文](#-中文)
+[1. 🇻🇳 Tiếng Việt](#1--tiếng-việt) &nbsp;•&nbsp; [2. 🇬🇧 English](#2--english) &nbsp;•&nbsp; [3. 🇨🇳 Tiếng Trung Quốc (中文)](#3--tiếng-trung-quốc-中文)
 
 ---
 
@@ -35,9 +35,9 @@ git clone https://github.com/congtruongwr/omni-zhouli.git ~/.codex/skills/omni-z
 
 ---
 
-## 🇻🇳 Tiếng Việt
+## 1. 🇻🇳 Tiếng Việt
 
-### 1. Giới Thiệu
+### 1.1. Giới Thiệu
 **Omni Zhouli** là hệ sinh thái kỹ năng LLM chuyển đổi phát ngôn đời thường thành văn phong lễ nghi cổ trang trang trọng mà trào phúng, lập luận chặt chẽ đến mức hài hước, đồng thời có thể giải mã ngược về ngôn ngữ đời thường một cách chuẩn xác, khả nghịch tuyệt đối.
 
 Hệ thống hoạt động theo nguyên tắc **Zero External Dependencies** (độc lập khép kín 100%), kết nối 3 phân hệ ngôn ngữ chuyên sâu:
@@ -45,7 +45,7 @@ Hệ thống hoạt động theo nguyên tắc **Zero External Dependencies** (�
 - 🇬🇧 **`speak-zhouli-english`**: English Zhouli-style, phong cách dịch thuật văn học cổ điển trang nhã.
 - 🇨🇳 **`speak-zhouli-chinese`**: 周礼白话翻译腔正宗, kết cấu tam vấn và ngụ ngôn kinh điển.
 
-### 2. Tính Năng Cốt Lõi
+### 1.2. Tính Năng Cốt Lõi
 - **Hai Chiều Chuyển Hóa:**
   - **Hỏi lễ (`to_zhouli`):** Nâng tầm việc nhỏ thành chuẩn mực trật tự và quy củ lễ nghi.
   - **Giải lễ (`to_plain`):** Bóc tách lớp vỏ cổ trang, dịch thẳng về ngôn ngữ đời thường ngắn gọn.
@@ -64,9 +64,9 @@ Hệ thống hoạt động theo nguyên tắc **Zero External Dependencies** (�
 
 ---
 
-## 🇬🇧 English
+## 2. 🇬🇧 English
 
-### 1. Overview
+### 2.1. Overview
 **Omni Zhouli** is an autonomous LLM prompt and skill ecosystem that transforms modern colloquial speech into solemn, ritualized ancient court prose—producing humor through rigorous debate and unexpected conclusions—while maintaining 100% bidirectional reversibility back into plain speech.
 
 Designed with **Zero External Dependencies**, it seamlessly coordinates 3 dedicated subsystems:
@@ -74,7 +74,7 @@ Designed with **Zero External Dependencies**, it seamlessly coordinates 3 dedica
 - 🇬🇧 **`speak-zhouli-english`**: English Zhouli style adopting dignified literary translation prose (without fake Elizabethan clichés).
 - 🇨🇳 **`speak-zhouli-chinese`**: Authentic Chinese vernacular Zhouli style with classical three-question cadence and allegorical reasoning.
 
-### 2. Core Capabilities
+### 2.2. Core Capabilities
 - **Bidirectional Transformation:**
   - **Ask the Rites (`to_zhouli`):** Elevates mundane daily events to matters of social propriety, duty, and cosmic order.
   - **Explain the Rites (`to_plain`):** Strips away ritual packaging and restores direct human meaning.
@@ -93,9 +93,9 @@ Designed with **Zero External Dependencies**, it seamlessly coordinates 3 dedica
 
 ---
 
-## 🇨🇳 中文
+## 3. 🇨🇳 Tiếng Trung Quốc (中文)
 
-### 1. 系统概述
+### 3.1. 系统概述
 **Omni Zhouli（合乎周礼 · 全能总控系统）** 是一套将现代日常口语改写为一本正经而略显荒唐的“周礼白话翻译腔”，并能将周礼体精准反向还原回人话的多语言 AI 提示词与技能生态。
 
 系统坚持 **100% 独立闭环（Zero External Dependencies）** 原则，统筹调度三大子系统：
@@ -103,7 +103,7 @@ Designed with **Zero External Dependencies**, it seamlessly coordinates 3 dedica
 - 🇬🇧 **`speak-zhouli-english`**：英语周礼白话翻译腔，兼具文学典雅与逻辑严谨，杜绝生硬莎士比亚腔。
 - 🇨🇳 **`speak-zhouli-chinese`**：正宗中文周礼体，融合《论语》式设问与《孟子》式取象比喻。
 
-### 2. 核心功能矩阵
+### 3.2. 核心功能矩阵
 - **双向转换机制：**
   - **问礼 (`to_zhouli`):** 将日常琐事上升到礼法、名分与秩序的高度，郑重其事而又妙趣横生。
   - **释礼 (`to_plain`):** 剥离周礼外壳，准确直白还原说话者的真实意图与情绪。
@@ -122,7 +122,7 @@ Designed with **Zero External Dependencies**, it seamlessly coordinates 3 dedica
 
 ---
 
-## 📁 目录结构 · Repository Structure
+## 📁 Cấu Trúc Thư Mục · Repository Structure · 目录结构
 
 ```text
 omni-zhouli/

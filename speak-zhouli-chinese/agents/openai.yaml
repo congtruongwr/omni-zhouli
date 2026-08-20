@@ -1,0 +1,14 @@
+interface:
+  display_name: Chu Lễ · Chinese
+  short_description: Viết và giải văn phong Chu Lễ bằng tiếng Trung tự nhiên
+  default_prompt: >-
+    Use $speak-zhouli-chinese to rewrite this in natural Chinese Chu Lễ style while preserving the speaker, addressee, intent, facts, and emotional direction.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+    - chatgpt
+    - codex
+    - api
+    - atlas
+  allow_implicit_invocation: true

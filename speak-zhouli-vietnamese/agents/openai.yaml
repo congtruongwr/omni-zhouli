@@ -1,0 +1,14 @@
+interface:
+  display_name: Chu Lễ · Vietnamese
+  short_description: Viết và giải văn phong Chu Lễ bằng tiếng Việt tự nhiên
+  default_prompt: >-
+    Dùng $speak-zhouli-vietnamese để viết lại câu này theo phong cách Chu Lễ Việt hóa, giữ đúng xưng hô và ý định.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+    - chatgpt
+    - codex
+    - api
+    - atlas
+  allow_implicit_invocation: true

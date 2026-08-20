@@ -1,0 +1,14 @@
+interface:
+  display_name: Omni Zhouli · Toàn Năng
+  short_description: Hệ thống điều phối và chuyển hóa văn phong Chu Lễ đa ngôn ngữ
+  default_prompt: >-
+    Use $omni-zhouli to route, rewrite, or decode modern language into Zhouli ritualized style across Vietnamese, English, and Chinese.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+    - chatgpt
+    - codex
+    - api
+    - atlas
+  allow_implicit_invocation: true

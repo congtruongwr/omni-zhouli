@@ -2,10 +2,12 @@
 
 > **Hệ Thống Siêu Kỹ Năng Chu Lễ Toàn Năng (Omni Zhouli Master System)**
 > Điều phối, chuyển hóa và giải mã văn phong Chu Lễ đa ngôn ngữ (**Tiếng Việt**, **English**, **中文**).
+> 
+> **Thương hiệu & Tác quyền:** Công Trưởng - HyProsLAFS Visonic
 
 [![Zero External Dependencies](https://img.shields.io/badge/Dependencies-Zero%20External-success.svg)](./SKILL.md)
 [![Languages](https://img.shields.io/badge/Languages-VI%20%7C%20EN%20%7C%20ZH-blue.svg)](./SKILL.md)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](./LICENSE)
 
 ---
 
@@ -13,7 +15,7 @@
 
 **Omni Zhouli** là hệ sinh thái kỹ năng LLM chuyển đổi phát ngôn đời thường thành văn phong lễ nghi cổ trang trang trọng mà trào phúng, lập luận chặt chẽ đến mức hài hước, đồng thời có thể giải mã ngược về ngôn ngữ đời thường một cách chuẩn xác, khả nghịch tuyệt đối.
 
-Hệ thống hoạt động theo nguyên tắc **Zero External Dependencies** (độc lập khép kín 100%), chuẩn hóa và kết nối 3 phân hệ ngôn ngữ chuyên sâu:
+Được phát triển và đóng gói bởi **Công Trưởng - HyProsLAFS Visonic**, hệ thống hoạt động theo nguyên tắc **Zero External Dependencies** (độc lập khép kín 100%), chuẩn hóa và kết nối 3 phân hệ ngôn ngữ chuyên sâu:
 
 - 🇻🇳 **`speak-zhouli-vietnamese`**: Chu Lễ Việt hóa, tôn trọng đại từ xã hội, Hán-Việt cổ phong mượt mà.
 - 🇬🇧 **`speak-zhouli-english`**: English Zhouli-style, phong cách dịch thuật văn học cổ điển trang nhã.
@@ -77,7 +79,7 @@ Tự động ánh xạ nhanh các đoản từ 1–4 ký tự mà không tốn t
 omni-zhouli/
 ├── SKILL.md                        # Master Hub điều phối tổng thể
 ├── README.md                       # Tài liệu hướng dẫn sử dụng
-├── LICENSE                         # Giấy phép mã nguồn mở MIT
+├── LICENSE                         # Giấy phép Apache License 2.0
 ├── agents/
 │   └── openai.yaml                 # Metadata cho Master Skill
 ├── assets/
@@ -98,6 +100,8 @@ omni-zhouli/
 
 ---
 
-## 5. Giấy phép (License)
+## 5. Giấy phép & Bản quyền (License & Copyright)
 
-Phát hành dưới giấy phép [MIT License](./LICENSE).
+Phát hành dưới giấy phép [Apache License, Version 2.0](./LICENSE).  
+Copyright © 2026 **Công Trưởng - HyProsLAFS Visonic**. Bảo lưu mọi quyền theo quy định của giấy phép.
+

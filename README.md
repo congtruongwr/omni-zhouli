@@ -122,26 +122,26 @@ Designed with **Zero External Dependencies**, it seamlessly coordinates 3 dedica
 
 ---
 
-## 📁 Cấu Trúc Thư Mục · Repository Structure · 目录结构
+## 📁 Repository Structure
 
 ```text
 omni-zhouli/
-├── SKILL.md                        # Master Hub 调配总控系统 (Master Skill)
-├── README.md                       # 三语详细说明文档 (Trilingual Documentation)
-├── LICENSE                         # Apache License 2.0 开源协议
+├── SKILL.md                        # Master Orchestration Hub (Master Skill)
+├── README.md                       # Comprehensive Trilingual Documentation
+├── LICENSE                         # Apache License 2.0
 ├── agents/
-│   └── openai.yaml                 # Master Skill 元数据定义
+│   └── openai.yaml                 # Master Skill Metadata
 ├── assets/
-│   └── icon.svg                    # 矢量图标 (Vector Icon)
-├── speak-zhouli-vietnamese/        # 越南语子系统 (Vietnamese Subsystem)
+│   └── icon.svg                    # Vector Icon Asset
+├── speak-zhouli-vietnamese/        # Vietnamese Subsystem
 │   ├── SKILL.md
 │   ├── agents/openai.yaml
 │   └── assets/icon.svg
-├── speak-zhouli-english/           # 英语子系统 (English Subsystem)
+├── speak-zhouli-english/           # English Subsystem
 │   ├── SKILL.md
 │   ├── agents/openai.yaml
 │   └── assets/icon.svg
-└── speak-zhouli-chinese/           # 中文子系统 (Chinese Subsystem)
+└── speak-zhouli-chinese/           # Chinese Subsystem
     ├── SKILL.md
     ├── agents/openai.yaml
     └── assets/icon.svg
@@ -149,7 +149,7 @@ omni-zhouli/
 
 ---
 
-## 📜 Giấy Phép & Bản Quyền · License & Copyright
+## 📜 License & Copyright
 
 Distributed under the **Apache License, Version 2.0**. See [`LICENSE`](./LICENSE) for more information.
 

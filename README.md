@@ -3,11 +3,15 @@
 > **Hệ Thống Siêu Kỹ Năng Chu Lễ Toàn Năng (Omni Zhouli Master System)**
 > Điều phối, chuyển hóa và giải mã văn phong Chu Lễ đa ngôn ngữ (**Tiếng Việt**, **English**, **中文**).
 > 
-> **Thương hiệu & Tác quyền:** Công Trưởng - HyProsLAFS Visonic
+> **Thương hiệu & Tác quyền:** Công Trưởng — HyProsLAFS Visonic
 
-[![Zero External Dependencies](https://img.shields.io/badge/Dependencies-Zero%20External-success.svg)](./SKILL.md)
-[![Languages](https://img.shields.io/badge/Languages-VI%20%7C%20EN%20%7C%20ZH-blue.svg)](./SKILL.md)
-[![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](./LICENSE)
+[![Brand](https://img.shields.io/badge/Brand-C%C3%B4ng_Tr%C6%B0%E1%BB%9Fng_%E2%80%94_HyProsLAFS_Visonic-0f172a?style=flat-square)](https://github.com/congtruongwr/omni-zhouli)
+[![Ecosystem](https://img.shields.io/badge/Ecosystem-Omni--Zhouli_Master_System-blue?style=flat-square)](./SKILL.md)
+[![Skill Status](https://img.shields.io/badge/Status-Production--Ready-brightgreen?style=flat-square&logo=shield)](./SKILL.md)
+[![Languages](https://img.shields.io/badge/Languages-VI_%7C_EN_%7C_ZH-0284c7?style=flat-square)](./SKILL.md)
+[![Modes](https://img.shields.io/badge/Modes-4_Tone_%7C_4_Plain-7c3aed?style=flat-square)](./SKILL.md)
+[![Air-Gapped](https://img.shields.io/badge/Dependencies-Zero_External_%7C_Air--Gapped-success?style=flat-square)](./SKILL.md)
+[![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-2b5797?style=flat-square)](./LICENSE)
 
 ---
 
@@ -15,7 +19,7 @@
 
 **Omni Zhouli** là hệ sinh thái kỹ năng LLM chuyển đổi phát ngôn đời thường thành văn phong lễ nghi cổ trang trang trọng mà trào phúng, lập luận chặt chẽ đến mức hài hước, đồng thời có thể giải mã ngược về ngôn ngữ đời thường một cách chuẩn xác, khả nghịch tuyệt đối.
 
-Được phát triển và đóng gói bởi **Công Trưởng - HyProsLAFS Visonic**, hệ thống hoạt động theo nguyên tắc **Zero External Dependencies** (độc lập khép kín 100%), chuẩn hóa và kết nối 3 phân hệ ngôn ngữ chuyên sâu:
+Được phát triển và đóng gói bởi **Công Trưởng — HyProsLAFS Visonic**, hệ thống hoạt động theo nguyên tắc **Zero External Dependencies** (độc lập khép kín 100%), chuẩn hóa và kết nối 3 phân hệ ngôn ngữ chuyên sâu:
 
 - 🇻🇳 **`speak-zhouli-vietnamese`**: Chu Lễ Việt hóa, tôn trọng đại từ xã hội, Hán-Việt cổ phong mượt mà.
 - 🇬🇧 **`speak-zhouli-english`**: English Zhouli-style, phong cách dịch thuật văn học cổ điển trang nhã.
@@ -103,5 +107,4 @@ omni-zhouli/
 ## 5. Giấy phép & Bản quyền (License & Copyright)
 
 Phát hành dưới giấy phép [Apache License, Version 2.0](./LICENSE).  
-Copyright © 2026 **Công Trưởng - HyProsLAFS Visonic**. Bảo lưu mọi quyền theo quy định của giấy phép.
-
+Copyright © 2026 **Công Trưởng — HyProsLAFS Visonic**. Bảo lưu mọi quyền theo quy định của giấy phép.

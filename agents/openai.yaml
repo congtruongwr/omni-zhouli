@@ -1,8 +1,8 @@
 interface:
-  display_name: Omni Zhouli · Toàn Năng
-  short_description: Hệ thống điều phối và chuyển hóa văn phong Chu Lễ đa ngôn ngữ
+  display_name: Omni Zhouli · Toàn Năng (v2.0)
+  short_description: Đa trường phái (Nho/Đạo/Thiền), 5 ngôi kể & phòng thủ an toàn 7 nhóm đa ngôn ngữ
   default_prompt: >-
-    Use $omni-zhouli to route, rewrite, or decode modern language into Zhouli ritualized style across Vietnamese, English, and Chinese.
+    Use $omni-zhouli to route, rewrite, or decode modern language across Confucian Zhouli, Daoist Lao-Zhuang, and Zen personas in Vietnamese, English, and Chinese.
   icon_small: assets/icon.svg
   icon_large: assets/icon.svg
 policy:
